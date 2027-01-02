@@ -14,6 +14,9 @@ A personal project that writes administrative documents automatically. I thought
 **[Ohiro Wallet Live](https://github.com/alexandreohiro/ohiro-wallet-live)** `Rust` `Axum`<br>
 An investment wallet that keeps money in whole cents, never in floating point, and signs its login session with HMAC-SHA256. Course project, with data kept in memory.
 
+**Drone Routing, Asa Sul** `Python` `A*`<br>
+Finds delivery routes between fixed points in Brasília, with A* search and an AI agent. Course project by a team of three: I led the idea and management, and a teammate wrote the original notebook.
+
 **[EMI Monitor](https://github.com/alexandreohiro/emi-monitor)** `Python`<br>
 Measures how much the Wi-Fi signal swings and warns when it crosses a limit. An experiment in finding clues of electrical noise with a sensor every laptop already has.
 
@@ -31,5 +34,5 @@ I completed a pentesting course and I practice on CTFs with Kali Linux. I finish
 
 ## Tools
 
-**I build with** Python, FastAPI, SQLAlchemy, SQL, C, Git and Linux.<br>
+**I build with** Python, FastAPI, SQLAlchemy, SQL, PostgreSQL, C, Git and Linux.<br>
 **I'm studying** Rust, Java, databases and quantum computing.
